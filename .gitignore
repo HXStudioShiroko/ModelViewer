@@ -1,0 +1,4 @@
+﻿bin/
+obj/
+*.user
+ModelViewer_log.txt
