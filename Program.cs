@@ -2054,6 +2054,7 @@ float4 PS(VSOut i) : SV_Target { return i.Col; }
 
 	private static void StartDrag(int sx, int sy)
 	{
+		_allPartsIdentity = false;
 		_dragging = true;
 		_dragPlaneNormal = Vector3.Normalize(GetForward());
 		_dragPlanePoint = _modelCenter;
